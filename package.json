@@ -1,0 +1,22 @@
+{
+  "name": "hcph-lsg-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "api": "npx playwright test --project=API",
+    "ui": "npx playwright test --project=UI",
+    "all": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

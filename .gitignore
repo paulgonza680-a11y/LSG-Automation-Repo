@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Playwright and test artifacts
+test-results/
+playwright-report/
+blob-report/
+Report-Result/
+test-results.json
+playwright/.cache/
+
+# Logs and coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+.nyc_output/
+
+# IDE and editor files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local tooling and certificates
+.cache/
+*.pem
+*.key
